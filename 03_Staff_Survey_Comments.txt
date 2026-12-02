@@ -1,0 +1,28 @@
+2026 STAFF PULSE SURVEY - COMMENTS ON FINANCE AND HR SERVICES
+(Fictional - for training use only. Used in Demo 3.)
+
+1. Waited almost 6 weeks for my Penang claim to be paid.
+2. Claims take forever. I'm out of pocket every month.
+3. I never know if the mileage rate is per km or per trip.
+4. The HR system logs me out every few minutes. I had to apply for leave three times.
+5. The Finance helpdesk team is always friendly and quick to reply.
+6. Why does reimbursement take a whole payroll cycle?
+7. My manager took 10 days to approve my leave request.
+8. Password reset for the expense system never works.
+9. The policy document is long and hard to find on the intranet.
+10. Reimbursement is slow, especially for overseas trips.
+11. The People team answered my maternity leave questions clearly and kindly.
+12. I can't access the HR system from my phone when I'm on site.
+13. Leave approvals get stuck when managers are travelling.
+14. The new meal limits are not explained anywhere.
+15. Still waiting on a claim from September.
+
+--------------------------------------------------
+TRAINER KEY - expected themes
+--------------------------------------------------
+Slow reimbursement (5): 1, 2, 6, 10, 15 - negative
+Expenses policy unclear (3): 3, 9, 14 - negative
+HR / expense system access problems (3): 4, 8, 12 - negative
+Helpful helpdesk staff (2): 5, 11 - positive
+Slow leave approvals (2): 7, 13 - negative
+Total: 15
